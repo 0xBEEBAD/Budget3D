@@ -12,7 +12,7 @@
   📄 Tech report (coming soon) &nbsp;|&nbsp;
   📄 <a href="https://arxiv.org/abs/2610.12307">BudgetPix paper</a> &nbsp;|&nbsp;
   🤗 <a href="https://huggingface.co/BudgetAny">Models</a> &nbsp;|&nbsp;
-  🧩 <a href="https://budgetany.github.io/">BudgetAny</a>: <a href="https://github.com/BudgetAny/BudgetPix">BudgetPix</a> · Budget3D · <a href="https://budgetany.github.io/budgetlatent/">BudgetLatent</a>
+  🧩 <a href="https://budgetany.github.io/">BudgetAny</a>: <a href="https://github.com/BudgetAny/BudgetPix">BudgetPix</a> · Budget3D · <a href="https://github.com/BudgetAny/BudgetLatent">BudgetLatent</a>
 </p>
 
 -----
@@ -32,9 +32,12 @@ least, empty space first, are merged into coarser tokens, and the full-resolutio
 
 ## 🔥 News
 
+- **Nov 2026:** [BudgetLatent](https://github.com/BudgetAny/BudgetLatent) is out: code and weights for FLUX.2 [klein] 4B Base, the step-distilled FLUX.2 [klein] 4B,
+  FLUX 3 Image Klein Base and the step-distilled FLUX 3 Image Klein, each at any token budget, for text to image, editing and multi-reference
+  generation, and with the FLUX 3 models' layout boxes ([project page](https://budgetany.github.io/budgetlatent/), [models](https://huggingface.co/BudgetAny)).
 - **Nov 2026:** Two community interfaces: an online [demo](https://huggingface.co/spaces/hugging-apps/budget3d-idol) of Budget3D-Idol on Hugging Face Spaces,
   with nothing to install, and a [WebUI](https://github.com/RetroUpgrade-YouTube/budget3d-webui) to run Budget3D locally. Thanks to their authors!
-- **Nov 2026:** Budget3D joins [BudgetAny](https://budgetany.github.io/), next to [BudgetPix](https://github.com/BudgetAny/BudgetPix) and [BudgetLatent](https://budgetany.github.io/budgetlatent/) (coming soon), with code and weights for Idol and Idol-turbo. The tech report is coming soon.
+- **Nov 2026:** Budget3D joins [BudgetAny](https://budgetany.github.io/), next to [BudgetPix](https://github.com/BudgetAny/BudgetPix) and [BudgetLatent](https://github.com/BudgetAny/BudgetLatent), with code and weights for Idol and Idol-turbo. The tech report is coming soon.
 
 ## 📦 Models
 
